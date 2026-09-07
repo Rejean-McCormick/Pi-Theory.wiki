@@ -1,1 +1,1 @@
-Pi Theory — Working Core v3.1 · Les faits, observations, interprétations et hypothèses doivent rester explicitement distingués.
+Pi Theory - Working Core v3.1 | Keep facts, observations, interpretations, and hypotheses explicitly distinct.

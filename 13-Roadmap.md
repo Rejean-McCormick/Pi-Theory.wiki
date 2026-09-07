@@ -1,77 +1,33 @@
 # Roadmap
 
-## Phase 1 — Stabilisation conceptuelle
+## Phase 1 - Canonical theory
 
-- maintenir une définition canonique de chaque terme ;
-- séparer faits, observations, interprétations et hypothèses ;
-- documenter précisément la provenance des transformations du décodage ;
-- supprimer les affirmations héritées qui ne résistent pas à la vérification.
+Keep one stable English definition of each concept and maintain the separation between facts, observations, interpretations, and hypotheses.
 
-## Phase 2 — Audit mathématique et méthodologique
+## Phase 2 - Reproducible decoding
 
-- formaliser complètement le pipeline ;
-- quantifier les degrés de liberté ;
-- construire des null models ;
-- comparer π à `e`, `√2`, `φ` et à des contrôles aléatoires ;
-- mettre en place des évaluations aveugles.
+Publish the full transformation procedure and code.
 
-## Phase 3 — Tests prospectifs
+## Phase 3 - Null-controlled tests
 
-- geler les règles avant l'analyse de nouvelles fenêtres ;
-- tester direction directe vs inversée ;
-- définir des prédictions sur les zéros futurs ;
-- tester la récursion et le résidu `ε` sous un protocole fixé à l'avance.
+Compare pi against mathematical and randomized controls under preregistered rules.
 
-## Phase 4 — Formalisation dynamique
+## Phase 4 - Formal dynamics
 
-Développer un modèle du type :
+Define differentiation, integration, coherence, thresholds, and scale transitions quantitatively.
 
-\[
-\frac{dx}{dt}=F_D(x)+F_M(x)
-\]
+## Phase 5 - Physical mechanisms
 
-avec des mesures explicites de différenciation, intégration, cohérence, viabilité et seuils.
+Investigate fields, oscillations, phase, symmetry breaking, criticality, and physical memory.
 
-Introduire un opérateur de changement d'échelle :
+## Phase 6 - Life and cognition
 
-\[
-x_{s+1}=R_s(x_s)
-\]
+Connect to origin-of-life research, autopoiesis, developmental regulation, and cognitive science.
 
-et demander quelles propriétés restent invariantes sous `R_s`.
+## Phase 7 - Language
 
-## Phase 5 — Ponts scientifiques
+Test attunement cross-linguistically with historical and phonological controls.
 
-Priorités :
+## Phase 8 - Pi-specific prediction
 
-- systèmes dynamiques ;
-- transitions critiques ;
-- renormalisation ;
-- contrôle/homéostasie ;
-- bioélectricité ;
-- origine de la vie ;
-- information physique ;
-- oscillations, modes et phase ;
-- espace-temps émergent.
-
-## Phase 6 — Langage et culture
-
-- établir des corpus multilingues ;
-- contrôler la parenté étymologique ;
-- distinguer onomatopée, iconicité et convergence indépendante ;
-- préenregistrer les critères de similarité phonétique/sémantique.
-
-## Phase 7 — Manuscrit
-
-Le futur livre devrait monter progressivement :
-
-```text
-fait
-→ observation
-→ interprétation
-→ hypothèse
-→ mécanisme
-→ test
-```
-
-Les parallèles historiques et théologiques viennent après les fondations mathématiques et méthodologiques, pas avant.
+Produce a quantitative, preregistered prediction that distinguishes pi from alternatives.

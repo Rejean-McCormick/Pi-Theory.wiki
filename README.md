@@ -1,7 +1,9 @@
-# Pi Theory GitHub Wiki pack
+# Pi Theory GitHub Wiki
 
-This directory is ready to be copied into the separate `REPO.wiki.git` repository created by GitHub when Wiki is enabled.
+This directory is ready to be copied into the separate GitHub Wiki repository.
 
 Start page: `Home.md`.
 
-`Home.md` is the recommended public entry point. It introduces the project progressively before sending readers into the detailed pages.
+All filenames are ASCII-safe and all content is in English.
+
+The Wiki is intentionally more gradual than the canonical `docs/` layer. It introduces the mathematics and central hypothesis before the decoding vocabulary.

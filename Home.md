@@ -1,244 +1,194 @@
-# Pi Theory — porte d'entrée
+# Pi Theory - Start Here
 
-**Pi Theory** est un programme de recherche spéculatif qui part d'un fait mathématique simple — le rôle de \(\pi\) dans la mesure du cercle — puis demande si certaines structures associées à cette constante peuvent fournir un modèle plus général de la manifestation, de l'organisation et du changement d'échelle.
+Pi Theory is a speculative research program that begins with a simple mathematical fact: pi is the invariant ratio between the circumference of a Euclidean circle and its diameter.
 
-L'objectif du projet n'est pas de confondre mathématiques, cosmologie et métaphysique. Il est au contraire de les **articuler en distinguant clairement ce qui est établi, ce qui est observé dans le décodage, ce qui est interprété et ce qui reste à tester**.
+```text
+pi = circumference / diameter
+```
+
+The project asks whether some of the structures associated with this relation can support a broader model of manifestation, organization, and change of scale.
+
+The goal is not to mix mathematics, cosmology, and metaphysics without distinction. The project explicitly separates what is mathematically established, what is reproducibly observed in the decoding, what is interpreted, and what remains hypothetical.
 
 ---
 
-## 1. Pourquoi partir de π ?
+## 1. Why begin with pi?
 
-Pour un cercle euclidien idéal :
+An ideal Euclidean circle has several exact properties:
 
-\[
-\pi=\frac{C}{d}
-\]
+- complete rotational symmetry;
+- equal radii;
+- no privileged angular direction;
+- a radius and a tangent at every point of the circumference;
+- one invariant ratio between circular extent and diametral extent.
 
-où \(C\) est la circonférence et \(d\) le diamètre.
+That ratio is pi.
 
-Le point de départ de Pi Theory est la structure du cercle idéal :
-
-- symétrie rotationnelle exacte ;
-- rayons tous égaux ;
-- aucune direction angulaire privilégiée ;
-- une infinité de points, donc une infinité de relations radiales et tangentielles dans le continuum idéal ;
-- un rapport invariant entre une **étendue rectiligne** — le diamètre — et une **fermeture circulaire** — la circonférence.
-
-On peut résumer cette relation par :
+Pi is exact, but its positional expansion never terminates and never becomes periodic. This gives Pi Theory its first philosophical tension:
 
 ```text
-linéaire ↔ circulaire
+finite determination -> exact relation -> inexhaustible representation
 ```
 
-π est un nombre exact et sans dimension. Son expansion dans une base positionnelle comme la base 10 est en revanche infinie et non périodique.
+The theory does not claim that the infinite digits are caused by the infinite number of radii or tangents. Those are different mathematical facts.
 
-Cette distinction fournit l'une des intuitions centrales du projet :
-
-> **une structure peut être exactement déterminée tout en ayant une représentation qui ne s'épuise pas dans une écriture finie.**
-
-Le fait mathématique s'arrête là. L'étape suivante est une hypothèse philosophique.
-
-→ [[Fondations mathématiques|01-Fondations-mathematiques]]
+[[Read more: Mathematical Foundations|01-Mathematical-Foundations]]
 
 ---
 
-## 2. La grande hypothèse
+## 2. The central hypothesis before the decoding
 
-Pi Theory demande si la structure exprimée par π peut être comprise comme une expression privilégiée d'une grammaire plus générale du réel.
-
-Dans sa forme la plus simple, cette grammaire est :
+Pi Theory proposes that a deep organizing structure may recur through a sequence like this:
 
 ```text
-unité
-→ distinction
-→ cohésion
-→ orientation
-→ différenciation ↔ intégration
-→ transition
-→ échelle
-→ nouveau régime d'organisation
+unity
+-> distinction
+-> cohesion
+-> differentiation
+<-> integration
+-> threshold transition
+-> new scale
 ```
 
-L'idée centrale n'est donc pas simplement que « tout est cercle » ou que « π contient Dieu ». La proposition est plus précise : **des processus de distinction, de liaison, de différenciation, d'intégration, de transition et de changement d'échelle pourraient constituer une architecture récurrente de la manifestation.**
+A new whole can preserve prior differences rather than erase them. That whole can then become part of a larger cycle.
 
-Le cercle et π seraient alors des expressions mathématiques particulièrement riches de cette architecture, sans être automatiquement identifiés à la Source, au monde physique ou à leurs représentations numériques.
+This is the conceptual core. The digit decoding comes later as a possible trace of the same architecture.
 
-Garde-fou fondamental :
-
-\[
-\boxed{\text{Source}\neq\pi\neq\text{chiffres de }\pi\neq\text{matière}}
-\]
-
-→ [[Noyau de la théorie|02-Noyau-de-la-theorie]]
+[[Read more: Core Theory|02-Core-Theory]]
 
 ---
 
-## 3. Où intervient le décodage ?
+## 3. The early-digit decoding
 
-Le décodage des premières décimales n'est **pas le point de départ mathématique** de Pi Theory. Il constitue une piste exploratoire apparue ensuite.
-
-Sous le pipeline stabilisé après exploration, une fenêtre des premières décimales conduit aux six blocs :
+Exploration of a finite early decimal window produced a stabilized sequence:
 
 ```text
-M → BIEN → GIHECEF → JNON → B0UM → SIZE
+M -> BIEN -> GIHECEF -> JNON -> B0UM -> SIZE
 ```
 
-La lecture fonctionnelle actuelle est :
+The current functional interpretation is:
 
 ```text
-cohésion
-→ orientation
-→ différenciation / traitement
-→ intégration / assemblage
-→ transition / seuil
-→ magnitude / échelle
+M       -> cohesion
+BIEN    -> orientation
+GIHECEF -> differentiation
+JNON    -> integration
+B0UM    -> threshold transition
+SIZE    -> scale or magnitude
 ```
 
-Le moteur central peut être résumé par :
+The original discovery was exploratory. The rules were not fixed before the results were observed. That means the sequence is reproducible under the stabilized procedure, but it is not yet confirmatory evidence.
 
-\[
-\boxed{\text{différenciation}\leftrightarrow\text{intégration}}
-\]
+[[Read more: Decoding and Method|03-Decoding-and-Method]]
 
-Ce qu'il faut distinguer :
+---
 
-| Niveau | Statut |
+## 4. B0UM and SIZE
+
+The relation
+
+```text
+B0UM -> SIZE
+```
+
+is one of the most important structures in the current theory.
+
+`B0UM` is interpreted generally as a threshold or creation-like transition. `SIZE` is interpreted as the entry into a new regime of magnitude, scale, measure, or metric structure.
+
+A cosmological reading is therefore possible:
+
+```text
+initial cosmological transition -> expansion / scale regime
+```
+
+The Big Bang is a candidate instance of this pattern. Pi Theory does not treat it as an ordinary explosion inside pre-existing space.
+
+[[Read more: B0UM, SIZE, and Cosmology|05-B0UM-SIZE-and-Cosmology]]
+
+---
+
+## 5. Inversion and return
+
+The decoding uses a reversed finite window. No known theorem about pi requires that reversal.
+
+A newer hypothesis gives it a possible structural meaning:
+
+```text
+manifestation: source -> world
+retrospective understanding: world -> source
+```
+
+The idea is not that pi literally predicts its own future. It is that a globally determined structure can be larger than any local stage of its resolution, and a later observer may reconstruct the generating order in reverse.
+
+The return may also be non-identical. A residual difference may remain and open a new cycle at a larger or different scale.
+
+[[Read more: Inversion, Return, and Cycles|04-Inversion-Return-and-Cycles]]
+
+---
+
+## 6. Matter, life, consciousness, and language
+
+The long-range research program asks whether the same architecture can be connected through explicit mechanisms:
+
+```text
+mathematical structure
+-> physical stabilization
+-> matter
+-> life
+-> cognition
+-> consciousness
+-> language and symbolic culture
+-> reflective recognition of structure
+```
+
+Matter is provisionally treated as stabilized history or inherited constraint. Life requires self-maintenance, heredity, energy flow, and evolution. Consciousness is not reduced to integration alone.
+
+The language hypothesis is also limited: human words are not assumed to have existed before humans. Instead, nature, cognition, and language may converge because they are shaped by shared deep constraints.
+
+[[Matter, Life, and Consciousness|06-Matter-Life-Consciousness]]
+
+[[Language, Culture, and Attunement|07-Language-Culture-Attunement]]
+
+---
+
+## 7. What would make Pi Theory scientifically stronger?
+
+The decisive task is not to accumulate more suggestive analogies. It is to make predictions that can fail.
+
+The current priorities are:
+
+- freeze future decoding rules before inspection;
+- compare pi with e, sqrt(2), phi, and random controls;
+- quantify the full search space used by the decoding;
+- use blind semantic evaluation;
+- test direction, zero positions, and recursive structure prospectively;
+- derive a quantitative prediction that depends specifically on pi.
+
+[[Read more: Scientific Program|09-Scientific-Program]]
+
+---
+
+## 8. Four levels to keep separate
+
+| Level | Example |
 |---|---|
-| Les chiffres de π | donnée mathématique objective |
-| Le pipeline final | transformation reproductible ex post |
-| Les six tokens | sorties reproductibles sous ce pipeline |
-| Leur sens ontologique | interprétation structurale |
-| Leur relation à la cosmologie | hypothèse |
-| Une fonction génératrice réelle de π | hypothèse forte à tester |
+| Established fact | `pi = C/d` in Euclidean geometry |
+| Reproducible decoding observation | the frozen procedure yields the six-token sequence |
+| Interpretation | `B0UM` functions as a threshold |
+| Hypothesis | the sequence reflects a real generative grammar of the universe |
 
-La découverte initiale était **exploratoire** : les règles n'avaient pas été préenregistrées avant l'apparition des résultats. La valeur scientifique future dépend donc de règles gelées, de contrôles, de comparaisons et de prédictions indépendantes.
+This distinction is the main guardrail of the project.
 
-→ [[Décodage et méthodologie|03-Decodage-et-methodologie]]
+[[Epistemic Status and Guardrails|11-Epistemic-Status-and-Guardrails]]
 
 ---
 
-## 4. Comment les principaux éléments s'articulent
+## Suggested reading paths
 
-Une fois le noyau posé, plusieurs branches se développent.
+**New reader:** Home -> Mathematical Foundations -> Core Theory -> Decoding and Method -> Scientific Program.
 
-### B0UM → SIZE
+**Physics or mathematics:** Mathematical Foundations -> B0UM/SIZE and Cosmology -> Scientific Program -> Roadmap.
 
-`B0UM` est interprété comme une **transition génératrice** ou un changement de régime. Sa lecture cosmologique la plus forte est celle d'un analogue du commencement cosmologique. `SIZE` vient ensuite comme magnitude, échelle, mesure et, dans cette lecture, déploiement d'un régime spatial.
+**Philosophy or metaphysics:** Core Theory -> Inversion/Return -> Authors and Convergences -> Epistemic Status.
 
-```text
-transition → échelle
-```
-
-Cette succession est étudiée en parallèle avec le Big Bang et l'expansion de l'espace-temps, sans prétendre que le décodage constitue à lui seul une preuve cosmologique.
-
-→ [[B0UM, SIZE et cosmologie|05-B0UM-SIZE-et-cosmologie]]
-
-### Retour et récursion
-
-La théorie explore également l'idée qu'une différenciation ne revienne pas simplement à son point initial, mais produise une unité nouvelle qui conserve une différence acquise :
-
-\[
-U_0\rightarrow\text{différenciation}\rightarrow U_1,\qquad U_1\neq U_0.
-\]
-
-Cela ouvre l'hypothèse de cycles successifs et de changements d'échelle : **retour sans répétition identique**.
-
-L'inversion utilisée dans le décodage est étudiée dans ce contexte comme possible lecture rétrospective ou mouvement de réintégration. Cette interprétation reste ouverte.
-
-→ [[Inversion, retour et cycles|04-Inversion-retour-et-cycles]]
-
-### Matière → vie → conscience
-
-La branche physique et biologique cherche à savoir si la même architecture peut être formulée sans métaphore à travers des mécanismes connus : stabilité dynamique, attracteurs, mémoire physique, auto-organisation, transitions de phase, autocatalyse, homéostasie, morphogenèse, intégration multi-échelle et cognition.
-
-```text
-structure dynamique
-→ stabilisation
-→ organisation
-→ vie
-→ cognition / conscience
-```
-
-→ [[Matière, vie et conscience|06-Matiere-vie-conscience]]
-
-### Langage et culture
-
-Pi Theory n'affirme pas que π « parlait français » avant l'humanité. L'hypothèse plus générale est que mathématiques, nature, cognition et langage pourraient être contraints par des structures communes, ce qui permettrait à certaines formes linguistiques ou symboliques de cristalliser des relations déjà présentes dans le réel.
-
-→ [[Langage, culture et attunement|07-Langage-culture-attunement]]
-
----
-
-## 5. Le projet en un seul schéma
-
-Après cette introduction, l'architecture complète peut être lue ainsi :
-
-```text
-principe / unité
-→ expression circulaire idéale
-→ C/d = π
-→ exactitude / représentation inépuisable
-→ distinction
-→ cohésion
-→ orientation
-→ différenciation ↔ intégration
-→ transition
-→ échelle
-→ organisation multi-échelle
-→ matière
-→ vie
-→ conscience
-→ lecture réflexive de la structure dont elle procède
-```
-
-Les hypothèses plus récentes de retour non identique, de résidu de différenciation et de cycles cosmologiques multiples se greffent **après** ce noyau ; elles ne sont pas nécessaires pour comprendre l'entrée de la théorie.
-
----
-
-## 6. Ce que Pi Theory cherche à devenir
-
-Pour passer d'une architecture métaphysique cohérente à un programme scientifique plus fort, il faut obtenir des conséquences qui :
-
-1. dépendent réellement de π et pas seulement d'une interprétation générale ;
-2. survivent à des comparaisons avec \(e\), \(\sqrt2\), \(\varphi\) et des séquences aléatoires ;
-3. contrôlent les degrés de liberté du décodage ;
-4. sont annoncées avant inspection des nouvelles données ;
-5. correspondent à une observation indépendante en mathématiques, physique, cosmologie ou sciences des systèmes.
-
-→ [[Programme scientifique|09-Programme-scientifique]]  
-→ [[Statut épistémique et garde-fous|11-Statut-epistemique-et-garde-fous]]
-
----
-
-## 7. Parcours de lecture
-
-**Pour découvrir le projet sans contexte :**
-
-1. [[Fondations mathématiques|01-Fondations-mathematiques]]
-2. [[Noyau de la théorie|02-Noyau-de-la-theorie]]
-3. [[Décodage et méthodologie|03-Decodage-et-methodologie]]
-4. [[B0UM, SIZE et cosmologie|05-B0UM-SIZE-et-cosmologie]]
-5. [[Inversion, retour et cycles|04-Inversion-retour-et-cycles]]
-
-**Pour évaluer la dimension scientifique :**
-
-1. [[Programme scientifique|09-Programme-scientifique]]
-2. [[Statut épistémique et garde-fous|11-Statut-epistemique-et-garde-fous]]
-3. [[Roadmap|13-Roadmap]]
-
-**Pour la dimension philosophique et culturelle :**
-
-1. [[Matière, vie et conscience|06-Matiere-vie-conscience]]
-2. [[Langage, culture et attunement|07-Langage-culture-attunement]]
-3. [[Auteurs et convergences|10-Auteurs-et-convergences]]
-4. [[e, π et i|08-e-pi-i]]
-
----
-
-## Version active et provenance
-
-La référence canonique du dépôt est le **Working Core v3.1 — Recursive Return**, sous `docs/`.
-
-Les documents de `corpus/original/` et `archive/` documentent l'histoire du projet. Plusieurs ont été rédigés, amplifiés ou reformulés avec assistance IA et peuvent contenir des erreurs, extrapolations ou formulations abandonnées. Ils servent à la provenance et à l'histoire de la découverte, pas d'autorité canonique.
-
-→ [[Sources et provenance|14-Sources-et-provenance]]
+**Language and cognition:** Language/Culture/Attunement -> Matter/Life/Consciousness -> Scientific Program.
