@@ -22,7 +22,9 @@ An ideal Euclidean circle has several exact properties:
 - a radius and a tangent at every point of the circumference;
 - one invariant ratio between circular extent and diametral extent.
 
-That ratio is pi.
+That ratio is pi. All Euclidean circles are similar under scaling, so changing size changes circumference and diameter together while leaving the quotient invariant.
+
+A circle can be defined geometrically without first using pi, and pi can also be defined analytically without beginning from a circle. The project therefore treats neither as the simple cause of the other. A deeper question is whether both express a common structure of symmetry, closure, measure, and rotation.
 
 Pi is exact, but its positional expansion never terminates and never becomes periodic. This gives Pi Theory its first philosophical tension:
 
@@ -30,7 +32,7 @@ Pi is exact, but its positional expansion never terminates and never becomes per
 finite determination -> exact relation -> inexhaustible representation
 ```
 
-The theory does not claim that the infinite digits are caused by the infinite number of radii or tangents. Those are different mathematical facts.
+The theory does not claim that the infinite digits are caused by the infinite number of radii or tangents. Those are different mathematical facts. Nor are the digits "triggered" by carrying out the division: computation reveals a representation of an exact value already mathematically determined.
 
 [[Read more: Mathematical Foundations|01-Mathematical-Foundations]]
 

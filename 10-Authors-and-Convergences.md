@@ -43,7 +43,8 @@ The existing research corpus identifies several high-priority families for sourc
 - Plato: the Good, cosmic order, recollection, inspiration, and naming;
 - Plotinus and Proclus: procession and return;
 - Pseudo-Dionysius: Good, eros, procession, and return;
-- Nicholas of Cusa: infinity, unity, mathematical symbolism, and contraction;
+- *The Book of the Twenty-Four Philosophers*: the infinite-sphere image as a metaphysical use of geometry, not as mathematical evidence;
+- Nicholas of Cusa: infinity, unity, mathematical symbolism, contraction, and center/circumference imagery;
 - Jacob Boehme: manifestation through differentiation and opposition;
 - Schelling: conscious and unconscious production;
 - Whitehead: integration of multiplicity into new unity;

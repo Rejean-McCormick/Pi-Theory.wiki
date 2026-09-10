@@ -11,7 +11,9 @@ unity -> distinction -> cohesion -> differentiation <-> integration
 
 The source principle is characterized by unity, balance, symmetry, no privileged direction, return, and inexhaustibility.
 
-The ideal circle is treated as a spatial expression of this principle, not as a literal pre-spatial object.
+The ideal circle is treated as a spatial expression of this principle, not as a literal pre-spatial object. A useful intermediate term is `circular structure`: the symmetry, closure, similarity, center-boundary relation, and absence of privileged angular direction shared by circles independently of a particular size or position.
+
+The theory should keep five levels distinct: Source as metaphysical hypothesis, circular structure as abstraction, the ideal Euclidean circle as mathematical object, `pi_exact` as invariant, and decimal digits as representation. No causal arrow between these levels is established by mathematics.
 
 ## First distinction
 

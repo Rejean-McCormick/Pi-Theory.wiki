@@ -36,4 +36,8 @@ Do not claim:
 - that string theory or E8 independently confirms the kernel;
 - that French words literally existed before humans;
 - that the infinity of circle radii causes pi's irrationality;
-- that pi has been shown to cause matter or the Big Bang.
+- that pi has been shown to cause matter or the Big Bang;
+- that a Euclidean circle literally exists outside metric or spatial structure;
+- that a circle causes pi, or pi causes a circle, as a mathematical event;
+- that computing decimal digits generates pi rather than represents it;
+- that every occurrence of pi in mathematics proves the presence of a literal hidden circle.

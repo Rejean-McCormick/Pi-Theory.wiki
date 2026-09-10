@@ -2,11 +2,15 @@
 
 **Source** - deepest principle in the theory; may receive a theological interpretation.
 
-**Ideal circle** - Euclidean structure with exact rotational symmetry and equal radii.
+**Ideal circle** - Euclidean structure with exact rotational symmetry and equal radii; a mathematical object in metric geometry.
+
+**Circular structure** - abstraction emphasizing symmetry, closure, similarity, and center-boundary organization without identifying that abstraction with a literal circle outside space.
 
 **pi_exact** - exact invariant `C/d`.
 
 **pi_represented** - positional digits used to express pi in a chosen base.
+
+**Digit computation** - finite temporal procedure for revealing digits of a representation; it does not generate `pi_exact`.
 
 **M** - cohesion or reintegration.
 
